@@ -11,6 +11,7 @@ body {
   color: hsl(234, 12%, 34%);
   line-height: 1.6;
   padding: 2rem;
+  margin-top: 70px;
 }
 
 /* ===== Intro Text ===== */
@@ -127,3 +128,4 @@ body {
     width: 400px;
   }
 }
+
